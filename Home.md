@@ -1,0 +1,2 @@
+Welcome to the Ekwerepeter wiki!
+Three days ago this month 3/August/2022, Something terrible happened at ETEBI IDUNG ASSAN,along NTAK INYANG ROAD, Saw one bus late time in a night past 12.O am, come and drop one gui the by market side, after that he trek to market, they got him there, and he started converses fire, fire,consume him, he said take to any church around here please, the man who got him took him there, when he rich there, he started conversion about his mission, at the church, said I killed my mother with women follow ship cloth, I killed 40 peoples.
